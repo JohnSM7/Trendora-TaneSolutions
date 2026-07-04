@@ -18,7 +18,7 @@
     "@astrojs/tailwind": "^5.1.4",
     "@tailwindcss/typography": "^0.5.15",
     "@astrojs/vercel": "^8.0.4",
-    "vue": "^3.5.13",
+    "vue": "^3.5.39",
     "tailwindcss": "^3.4.17",
     "tailwindcss-animate": "^1.0.7",
     "@tane/ui": "workspace:*",
